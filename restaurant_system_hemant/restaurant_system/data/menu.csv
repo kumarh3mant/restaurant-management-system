@@ -1,0 +1,9 @@
+item_id,name,category,price,available
+M01,Garlic Bread,Starters,5.50,true
+M02,Tomato Soup,Starters,6.25,true
+M03,Margherita Pizza,Mains,12.00,true
+M04,Grilled Salmon,Mains,18.50,true
+M05,Pasta Alfredo,Mains,14.00,true
+M06,Chocolate Lava Cake,Desserts,7.50,true
+M07,Fresh Lime Soda,Beverages,3.50,true
+M08,Iced Coffee,Beverages,4.25,false
